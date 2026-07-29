@@ -23,14 +23,14 @@ This is called a bag-of-words retrival system.
 ## Setup
 
 ```bash
-pip install PyPDF2 python-docx scikit-learn numpy
+uv add PyPDF2 python-docx scikit-learn numpy
 ```
 
 ## Usage
 
 ```bash
-python doc_chatbot.py your_document.pdf
-python doc_chatbot.py your_document.docx
+uv run doc_chatbot.py your_document.pdf
+uv run python doc_chatbot.py your_document.docx
 ```
 
 Then just type questions:
